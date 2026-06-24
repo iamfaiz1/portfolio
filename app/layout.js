@@ -7,7 +7,7 @@ const outfit = Outfit({
 });
 
 const ovo = Ovo({
-  weight: ["400"],
+  weight: "400",
   subsets: ["latin"],
 });
 
